@@ -8,6 +8,7 @@ Building developer tools and open-source integrations around **[X-APIKEY (`https
 
 - **OpenAI SDK Drop-In (`https://api.x-apikey.com/v1`)**: Switch `base_url` in under 2 minutes inside **OpenCode**, **Cursor**, **Cline**, **LiteLLM**, **Dify**, **n8n**, **MoneyPrinterTurbo**, Python, or TypeScript.
 - **Transparent Self-Serve Pay-As-You-Go**: Top up starting from `~$1 USD` (`1 credit = 1,000 VND`), zero monthly subscription lock-in, context-cache savings up to 80%, and 100% automatic credit refund on upstream errors.
+- **Daily Free Token**: Daily check-in at **[https://x-apikey.com/free-token](https://x-apikey.com/free-token)** (solve Captcha) unlocks the daily free token quota for `deepseek-v4.1-flash-1017` and `hy4-flash` — **100 requests/day**, **3,000,000 tokens/model/day** (resets `00:00 UTC+7`); invite friends for `+50 requests` and `+2,000,000 tokens` per successful invite. Use the auto-issued free-tier credential displayed on that page (`https://api.x-apikey.com/v1`).
 
 ---
 
@@ -24,9 +25,10 @@ Building developer tools and open-source integrations around **[X-APIKEY (`https
 ## Live Active Models & Rates (Auto-Synced Every 6 Hours from `x-apikey.com`)
 
 <!-- LIVE_XAPIKEY_CATALOG_START -->
-**Live Sync (UTC):** `2026-12-18T21:25:22Z` · **Gateway Base URL:** `https://api.x-apikey.com/v1`  
+**Live Sync (UTC):** `2026-12-19T03:25:23Z` · **Gateway Base URL:** `https://api.x-apikey.com/v1`  
 **Billing Policy:** Self-serve Pay-As-You-Go starting from ~$1 USD (1 credit = 1,000 VND), no monthly lock-in, 100% auto-refund on upstream failure.  
-**Exchange Reference:** `1 credit = 1,000 VND` · `1 USD ≈ 26,000 VND`
+**Exchange Reference:** `1 credit = 1,000 VND` · `1 USD ≈ 26,000 VND`  
+**Daily Free Token:** Daily check-in at https://x-apikey.com/free-token unlocks quota for `deepseek-v4.1-flash-1017` & `hy4-flash` (100 requests/day, 3,000,000 tokens/model/day, resets 00:00 UTC+7; invite bonus +50 requests and +2,000,000 tokens per successful invite).
 
 ### Active Token-Metered Models (Chat / Embedding / Decision)
 
@@ -94,5 +96,5 @@ Building developer tools and open-source integrations around **[X-APIKEY (`https
 - **Total Active Models:** `51` (Recommended low-cost chat: `gpt-6-luna`, 4K image: `gpt-2.6-flare-4k`)
 - **XVoice Studio (`studio` tier):** `$0.000243/credit (~6.32 VND/credit)` at `https://x-apikey.com/api/xvoice/tts` — enabled: `dialogue`, `dubbing`, `history`, `isolator`, `ivc`, `music`, `pronunciation_dictionaries`, `sfx`, `sts`, `stt`, `stt_realtime`, `tts`, `voice_changer`, `voice_design`, `voices`
 - **ComfyUI Cloud Proxy:** `https://api.x-apikey.com/v1/xcomfy` (`6` workflow bundles)
-- **Digital Storefront:** `749` active SKUs across `36` categories
+- **Digital Storefront:** `750` active SKUs across `36` categories
 <!-- LIVE_XAPIKEY_CATALOG_END -->
